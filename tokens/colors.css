@@ -1,0 +1,116 @@
+/* ============================================================
+   Río Futuro Procesos · Bueno Farms — Color System
+   Two-brand palette:
+   · Río Futuro  = corporate, navy/azul (#1A5275) — serious,
+     reliable, B2B exporter.
+   · Bueno Farms = product submark, forest green (#065408) +
+     lime accent (#81C609) — warm, hand-made, of the land.
+   Anchors sourced from the official brand palette doc.
+   ============================================================ */
+
+:root {
+  /* ---------- Río Futuro · Azul (corporate primary) ---------- */
+  --rf-navy-950: #0B2433;
+  --rf-navy-900: #102F44;
+  --rf-navy-800: #163F5A;
+  --rf-navy-700: #1A5275; /* ANCHOR — Azul corporativo */
+  --rf-navy-600: #2B6589;
+  --rf-navy-500: #4A7E9D;
+  --rf-navy-400: #6E99B2;
+  --rf-blue-300: #A9C3CC; /* ANCHOR — firma / texto cargo */
+  --rf-blue-200: #B5D0D9; /* ANCHOR — firma / disclaimer */
+  --rf-blue-100: #D6E4EA;
+  --rf-blue-50:  #EDF3F6;
+
+  /* ---------- Bueno Farms · Verde Bosque (primary) ---------- */
+  --bf-forest-900: #033603;
+  --bf-forest-800: #044804;
+  --bf-forest-700: #065408; /* ANCHOR — Pantone 357C, logo BUENO */
+  --bf-forest-600: #1A6A1C;
+  --bf-forest-500: #3C8A3E;
+  --bf-forest-400: #6BAA6C;
+  --bf-forest-300: #9DC79E;
+  --bf-forest-200: #C7E0C8;
+  --bf-forest-100: #E4F1E4;
+  --bf-forest-50:  #F1F8F1;
+
+  /* ---------- Bueno Farms · Verde Lima (accent) ---------- */
+  --bf-lime-700: #4F7A06;
+  --bf-lime-600: #689F07;
+  --bf-lime-500: #81C609; /* ANCHOR — Pantone 368C, logo FARMS */
+  --bf-lime-400: #9AD436;
+  --bf-lime-300: #B6E069;
+  --bf-lime-200: #D2EBA0;
+  --bf-lime-100: #E8F5CF;
+  --bf-lime-50:  #F4FAE7;
+
+  /* ---------- Neutrals — slate, shared across both brands ---------- */
+  --neutral-950: #0A0F1A;
+  --neutral-900: #111827;
+  --neutral-800: #1E293B;
+  --neutral-700: #334155;
+  --neutral-600: #475569;
+  --neutral-500: #64748B;
+  --neutral-400: #94A3B8;
+  --neutral-300: #CBD5E1;
+  --neutral-200: #E2E8F0;
+  --neutral-100: #F1F5F9;
+  --neutral-50:  #F8FAFC;
+  --white:       #FFFFFF;
+
+  /* ---------- Berry accents — from product photography.
+       Used sparingly as data/category color, never as UI chrome. ---------- */
+  --berry-strawberry: #E1352F;
+  --berry-raspberry:  #C8326B;
+  --berry-blueberry:  #3E5AA8;
+  --berry-blackberry: #4B2A55;
+  --berry-cherry:     #9E1B32;
+
+  /* ---------- Semantic — feedback ---------- */
+  --success: #3C8A3E;
+  --success-bg: #E4F1E4;
+  --warning: #C77A0A;
+  --warning-bg: #FBF0DC;
+  --danger:  #C0392B;
+  --danger-bg: #FBE7E4;
+  --info:    #1A5275;
+  --info-bg: #EDF3F6;
+
+  /* ============================================================
+     SEMANTIC ALIASES — reach for these in components.
+     ============================================================ */
+
+  /* Brand primaries */
+  --brand-primary:      var(--rf-navy-700);  /* Río Futuro corporate */
+  --brand-primary-deep: var(--rf-navy-900);
+  --brand-secondary:    var(--bf-forest-700); /* Bueno Farms */
+  --brand-accent:       var(--bf-lime-500);   /* Lime highlight */
+
+  /* Text */
+  --text-strong:  var(--neutral-900);
+  --text-body:    var(--neutral-700);
+  --text-muted:   var(--neutral-500);
+  --text-subtle:  var(--neutral-400);
+  --text-on-dark: var(--white);
+  --text-on-brand:var(--white);
+  --text-link:    var(--rf-navy-700);
+
+  /* Surfaces */
+  --surface-page:    var(--neutral-50);
+  --surface-card:    var(--white);
+  --surface-sunken:  var(--neutral-100);
+  --surface-inverse: var(--rf-navy-900);
+  --surface-brand:   var(--rf-navy-700);
+  --surface-brand-soft: var(--rf-blue-50);
+  --surface-farm:    var(--bf-forest-700);
+  --surface-farm-soft: var(--bf-forest-50);
+
+  /* Borders */
+  --border-subtle:  var(--neutral-200);
+  --border-default: var(--neutral-300);
+  --border-strong:  var(--neutral-400);
+  --border-brand:   var(--rf-navy-700);
+
+  /* Focus */
+  --focus-ring: var(--bf-lime-500);
+}

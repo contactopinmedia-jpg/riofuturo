@@ -1,0 +1,15 @@
+<!-- @dsCard group="Colors" viewport="700x170" name="Semantic feedback" subtitle="Success · warning · danger · info" -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;background:var(--surface-card);font-family:var(--font-sans);padding:18px;display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px}
+  .item{border:1px solid var(--border-subtle);border-radius:var(--radius-md);overflow:hidden}
+  .bar{height:40px;display:flex;align-items:center;padding:0 12px;color:#fff;font-weight:600;font-size:13px}
+  .soft{padding:10px 12px;font-size:11px}
+  .soft b{font-weight:600}
+  .mono{font-family:var(--font-mono);color:var(--text-muted);font-size:10px}
+</style></head><body>
+  <div class="item"><div class="bar" style="background:var(--success)">Success</div><div class="soft" style="background:var(--success-bg);color:var(--bf-forest-700)"><b>Confirmed</b><div class="mono">3C8A3E</div></div></div>
+  <div class="item"><div class="bar" style="background:var(--warning)">Warning</div><div class="soft" style="background:var(--warning-bg);color:#7a4a06"><b>Attention</b><div class="mono">C77A0A</div></div></div>
+  <div class="item"><div class="bar" style="background:var(--danger)">Danger</div><div class="soft" style="background:var(--danger-bg);color:#7a241b"><b>Error</b><div class="mono">C0392B</div></div></div>
+  <div class="item"><div class="bar" style="background:var(--info)">Info</div><div class="soft" style="background:var(--info-bg);color:var(--rf-navy-700)"><b>Note</b><div class="mono">1A5275</div></div></div>
+</body></html>

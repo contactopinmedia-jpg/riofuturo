@@ -1,0 +1,28 @@
+/* ============================================================
+   Río Futuro — Iconography
+   Icon system: Iconoir (https://iconoir.com) — open-source,
+   1.5px stroke, rounded-join line icons. Their clean,
+   architectural line quality echoes the Río Futuro logo's
+   landscape line-art. Loaded as a webfont from CDN.
+
+   Usage:  <i class="iconoir-leaf"></i>
+           <i class="iconoir-snow-flake" style="font-size:24px"></i>
+   Sizing inherits font-size; color inherits currentColor.
+   ============================================================ */
+
+@import url("https://cdn.jsdelivr.net/npm/iconoir@7.10.1/css/iconoir.css");
+
+:root {
+  --icon-size-sm: 16px;
+  --icon-size-md: 20px;
+  --icon-size-lg: 24px;
+  --icon-size-xl: 32px;
+  --icon-stroke: 1.5px; /* Iconoir native stroke */
+}
+
+[class^="iconoir-"],
+[class*=" iconoir-"] {
+  display: inline-flex;
+  vertical-align: middle;
+  line-height: 1;
+}

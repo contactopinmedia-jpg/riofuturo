@@ -1,0 +1,28 @@
+<!-- @dsCard group="Brand" viewport="700x300" name="Logos a color · variantes" subtitle="Río Futuro Procesos, Bueno Farms color/blanco, slogan y mapas" -->
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  html,body{margin:0}
+  .wrap{width:700px;font-family:var(--font-sans);background:#FBFAF6}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr)}
+  .cell{height:118px;display:flex;align-items:center;justify-content:center;padding:14px;position:relative}
+  .cell img{max-width:84%;max-height:62%;object-fit:contain}
+  .cap{position:absolute;left:0;right:0;bottom:7px;text-align:center;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase}
+  .onlight{background:#FBFAF6}.onlight .cap{color:#8593A0}
+  .ondark{background:var(--rf-navy-700,#0B2433)}.ondark .cap{color:rgba(255,255,255,.5)}
+  .ongreen{background:var(--bf-forest-700,#054508)}.ongreen .cap{color:rgba(255,255,255,.55)}
+  .mapcell img{max-height:88%;max-width:none}
+</style></head>
+<body>
+  <div class="wrap">
+    <div class="grid">
+      <div class="cell ondark"><img src="../assets/logos/logo-riofuturo-procesos-white.svg" alt="Río Futuro Procesos"><span class="cap">RF Procesos · blanco</span></div>
+      <div class="cell onlight"><img src="../assets/logos/logo-buenofarms-color.svg" alt="Bueno Farms color"><span class="cap">BF color</span></div>
+      <div class="cell ongreen"><img src="../assets/logos/logo-buenofarms-white.svg" alt="Bueno Farms blanco"><span class="cap">BF blanco</span></div>
+      <div class="cell ondark"><img src="../assets/logos/Slogan-white.svg" alt="Slogan"><span class="cap">Slogan · blanco</span></div>
+      <div class="cell mapcell onlight"><img src="../assets/illustrations/mapa-chile-negro.svg" alt="Mapa Chile negro"><span class="cap">Mapa · negro</span></div>
+      <div class="cell mapcell ondark"><img src="../assets/illustrations/mapa-chile-blanco.svg" alt="Mapa Chile blanco"><span class="cap">Mapa · blanco</span></div>
+      <div class="cell mapcell onlight"><img src="../assets/logos/LogoRioFuturo.svg" alt="Río Futuro navy"><span class="cap">RF · navy</span></div>
+      <div class="cell mapcell onlight"><img src="../assets/logos/LogoBuenoFarms.svg" alt="Bueno Farms navy"><span class="cap">BF · oscuro</span></div>
+    </div>
+  </div>
+</body></html>
