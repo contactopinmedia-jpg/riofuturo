@@ -1,23 +1,56 @@
 /* ============================================================
    Río Futuro — Fonts
-   Primary typeface: the brand manual specifies "Lemon Sans
-   Rounded" (not yet licensed/available). Rubik — a rounded
-   geometric grotesque — is used as the working substitute.
-   Variable weight axis 300–900.
+   Primary typeface: "Lemon Sans Rounded" (per the brand manual).
+   Lemon Sans is a static family (one file per weight), so each
+   cut is declared separately below. Weight coverage: Light 300,
+   Regular 400, Medium 500, Bold 700 (Bold also serves 600–900,
+   since Lemon Sans Rounded has no distinct SemiBold/Black cut).
    ============================================================ */
 
 @font-face {
-  font-family: "Rubik";
-  src: url("../assets/fonts/Rubik-VariableFont_wght.ttf") format("truetype-variations");
-  font-weight: 300 900;
+  font-family: "Lemon Sans Rounded";
+  src: url("../assets/fonts/LemonSansRounded-Light.woff") format("woff");
+  font-weight: 300;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Rubik";
-  src: url("../assets/fonts/Rubik-Italic-VariableFont_wght.ttf") format("truetype-variations");
-  font-weight: 300 900;
+  font-family: "Lemon Sans Rounded";
+  src: url("../assets/fonts/LemonSansRounded-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lemon Sans Rounded";
+  src: url("../assets/fonts/LemonSansRounded-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lemon Sans Rounded";
+  src: url("../assets/fonts/LemonSansRounded-Bold.woff") format("woff");
+  font-weight: 600 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lemon Sans Rounded";
+  src: url("../assets/fonts/LemonSansRounded-Italic.woff") format("woff");
+  font-weight: 300 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lemon Sans Rounded";
+  src: url("../assets/fonts/LemonSansRounded-BoldItalic.woff") format("woff");
+  font-weight: 600 900;
   font-style: italic;
   font-display: swap;
 }

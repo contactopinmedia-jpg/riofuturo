@@ -2,7 +2,7 @@ import React from "react";
 
 /**
  * Stat — headline figure block for company facts and KPIs
- * (production capacity, markets, tons). Big Rubik numeral with a
+ * (production capacity, markets, tons). Big Lemon Sans Rounded numeral with a
  * label and optional Iconoir icon. The brand leans on these heavily.
  */
 export function Stat({ value, label, sub, icon, align = "left", tone = "navy", style, ...rest }) {

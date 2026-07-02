@@ -11,10 +11,10 @@ Read the `readme.md` file within this skill, and explore the other available fil
 Key facts to anchor on:
 - **Two registers.** Río Futuro = corporate, navy `#1A5275`, clean and serious.
   Bueno Farms = product, forest green `#065408` + lime `#81C609`, warm and hand-made.
-  They share one type system (Rubik) and one neutral scale.
+  They share one type system (Lemon Sans Rounded) and one neutral scale.
 - **Voice:** first-person plural ("we / our"), warm but fact-led; lead with numbers;
   no emoji; never candy-cute or "fresh market" framing (the product is frozen).
-- **Icons:** Iconoir line icons only. **Type:** Rubik (stand-in for Lemon Sans Rounded).
+- **Icons:** Iconoir line icons only. **Type:** Lemon Sans Rounded.
 
 If creating visual artifacts (slides, mocks, throwaway prototypes, marketing pages),
 copy assets out of `assets/` and link `styles.css`, then produce static HTML files for

@@ -38,7 +38,7 @@ Serious & reliable, but close & human — never cold-corporate, never candy-cute
 - `paleta-colores-rf-bf.html` — extended color palette (basis for the token scales).
 - `Rio_Futuro_2026_Corporate_Press` (PPTX) — corporate deck; source of copy, figures,
   photography and packshots used throughout this system.
-- Logos / illustration / slogan SVGs and Rubik variable fonts — see `assets/`.
+- Logos / illustration / slogan SVGs and Lemon Sans Rounded fonts — see `assets/`.
 
 ---
 
@@ -83,9 +83,8 @@ chrome. Backgrounds are white or pale blue (`--rf-blue-50`); dark sections use n
 900/800; product sections use forest 700. One or two background colors per surface,
 never a rainbow. Tokens: `tokens/colors.css`.
 
-**Type.** One family does everything: **Rubik** — a rounded geometric grotesque — as a
-working stand-in for the manual's *Lemon Sans Rounded* (not yet licensed; see Caveats).
-Rounded terminals carry the warm register; heavy weights + tight `-0.03em` tracking
+**Type.** One family does everything: **Lemon Sans Rounded** — a rounded geometric sans,
+per the brand manual. Rounded terminals carry the warm register; heavy weights + tight `-0.03em` tracking
 carry the serious register. Display 44–76px / 700, headings 600, body 16px / 400 / 1.6.
 Calibri (the manual's email font) is intentionally **not** shipped — email only.
 **Cordelina** — an elegant flowing italic serif — is the **slogan** typeface
@@ -143,7 +142,7 @@ hand-made vector marks are the brand assets themselves (logos, slogan, field, ma
 **assets/**
 - `logos/` — `LogoRioFuturo.svg`, `LogoBuenoFarms.svg`, combined horizontal/vertical, `Slogan.svg`.
 - `illustrations/` — `Ilustracion-campo.svg` (field), `mapa-de-chile.svg`.
-- `fonts/` — Rubik variable (normal + italic), Cordelina (slogan-only display face).
+- `fonts/` — Lemon Sans Rounded (Light/Regular/Medium/Bold + italics), Cordelina (slogan-only display face).
 - `photos/` — berry macros & bushes, plant/IQF, retail, packaging line.
   - `photos/landscapes/` — Patagonia origin imagery (estate aerial, volcano-over-lake, turquoise rivers, native forest, autumn valleys, pasture). Use full-bleed for heroes & the origin/sustainability story.
   - `photos/lifestyle/` — Bueno Farms warmth: families and kids eating the frozen product outdoors. Use for the "closeness" pillar and consumer-facing pieces.

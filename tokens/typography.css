@@ -1,7 +1,7 @@
 /* ============================================================
    Río Futuro — Typography
-   One family does all the work: Rubik (stand-in for
-   Lemon Sans Rounded). Rounded terminals carry the warm,
+   One family does all the work: Lemon Sans Rounded.
+   Rounded terminals carry the warm,
    approachable Bueno Farms register; tight tracking and
    heavy weights carry the serious Río Futuro register.
    Calibri (manual's email font) is intentionally NOT shipped —
@@ -10,11 +10,11 @@
 
 :root {
   /* Families */
-  --font-sans: "Rubik", "Helvetica Neue", Arial, system-ui, sans-serif;
-  --font-display: "Rubik", "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Lemon Sans Rounded", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --font-display: "Lemon Sans Rounded", "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
   /* Slogan-only display face — restricted use (see fonts.css) */
-  --font-slogan: "Cordelina", "Rubik", cursive;
+  --font-slogan: "Cordelina", "Lemon Sans Rounded", cursive;
 
   /* Weights */
   --fw-light: 300; /* @kind font */

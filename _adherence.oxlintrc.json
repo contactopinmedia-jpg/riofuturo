@@ -36,8 +36,8 @@
         "message": "Raw px value — use a design-system spacing token via var()."
       },
       {
-        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Rubik|Cordelina))/i]",
-        "message": "Font not provided by the design system. Available: Rubik, Cordelina."
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Lemon Sans Rounded|Cordelina))/i]",
+        "message": "Font not provided by the design system. Available: Lemon Sans Rounded, Cordelina."
       },
       {
         "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|tone|solid|berry|iconStart|style|key|ref|className|style|children)$/]",
@@ -459,7 +459,7 @@
     },
     "fontFamilies": [
       "Cordelina",
-      "Rubik"
+      "Lemon Sans Rounded"
     ]
   }
 }
